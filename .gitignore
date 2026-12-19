@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# MATLAB / Simulink build files
+slprj/
+*.slxc
+*.asv
+.vscode/
+.idea/

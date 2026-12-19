@@ -1,0 +1,4 @@
+matlab/** -text
+*.slx binary
+*.png binary
+*.jpg binary
