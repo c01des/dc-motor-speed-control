@@ -1,0 +1,138 @@
+{
+  "tp1": {
+    "physical_model": {
+      "k": 0.6573,
+      "wn": 331.8,
+      "zeta": 0.3021
+    },
+    "identified_from_step": {
+      "b": 65.73,
+      "a": 24.29,
+      "Tosc": 0.01986,
+      "Wosc": 316.4,
+      "k": 0.6573,
+      "D": 1.37,
+      "zeta": 0.302,
+      "wn": 331.9
+    },
+    "report_model": {
+      "k": 0.657,
+      "D": 1.368,
+      "wn": 329.75,
+      "zeta": 0.305
+    },
+    "open_loop_load": {
+      "speed_before": 65.73,
+      "speed_after": 57.08
+    },
+    "p_control": {
+      "kp_49_used_in_files": {
+        "Kp": 49.0,
+        "static_error_pct": 3.013,
+        "pm_deg_model": 6.21,
+        "wc_model": 1894.0,
+        "pm_deg_physical": 6.19,
+        "wc_physical": 1907.0,
+        "peak": 179.2,
+        "speed_before_load": 96.99,
+        "speed_after_load": 96.73
+      },
+      "kp_for_2pct_formula": {
+        "Kp": 74.58,
+        "static_error_pct": 2.0,
+        "pm_deg_model": 5.01,
+        "wc_model": 2327.0,
+        "pm_deg_physical": 4.99,
+        "wc_physical": 2343.0,
+        "peak": 183.7,
+        "speed_before_load": 98.0,
+        "speed_after_load": 97.83
+      }
+    },
+    "pi_control_added": {
+      "wc": 329.7,
+      "Ti": 0.003033,
+      "Kp": 0.6522,
+      "Ki": 215.1,
+      "pm_deg_model": 45.0,
+      "pm_deg_physical": 45.1,
+      "gm_db_physical": 11.2,
+      "overshoot_pct": 7.585,
+      "settling_5pct_s": 0.0371,
+      "min_speed_after_load": 87.31,
+      "speed_end": 99.98
+    }
+  },
+  "tp2": {
+    "K_formula_2zeta_1.4": 2.249,
+    "K_formula_zeta_0.7071": 2.196,
+    "analog_p": {
+      "K": 2.24,
+      "final": 0.8375,
+      "overshoot_pct": 4.551,
+      "settling_5pct_s": 0.3704,
+      "static_error_pct": 16.25,
+      "pm_deg": 77.7,
+      "wc_rad_s": 4.577
+    },
+    "digital_te_sweep": {
+      "0.01": {
+        "max_pole_mag": 0.9477,
+        "peak": 0.8813,
+        "settling_5pct_s": 0.591
+      },
+      "0.025": {
+        "max_pole_mag": 0.8792,
+        "peak": 0.8911,
+        "settling_5pct_s": 0.636
+      },
+      "0.05": {
+        "max_pole_mag": 0.7886,
+        "peak": 0.9107,
+        "settling_5pct_s": 0.671
+      },
+      "0.1": {
+        "max_pole_mag": 0.6781,
+        "peak": 0.9609,
+        "settling_5pct_s": 0.707
+      },
+      "0.25": {
+        "max_pole_mag": 0.6076,
+        "peak": 1.14,
+        "settling_5pct_s": 1.244
+      },
+      "0.5": {
+        "max_pole_mag": 0.5777,
+        "peak": 1.761,
+        "settling_5pct_s": 3.21
+      },
+      "1": {
+        "max_pole_mag": 2.597
+      }
+    },
+    "stability_limit_te_s": 0.5623,
+    "noise": {
+      "Te_s": 0.025,
+      "amplitude": 1.0,
+      "by_frequency_hz": {
+        "122": {
+          "alias_hz": 2.0,
+          "analog_ripple_pp": 0.000175,
+          "digital_ripple_pp": 0.631,
+          "digital_butterworth_ripple_pp": 0.0175
+        },
+        "150": {
+          "alias_hz": 10.0,
+          "analog_ripple_pp": 0.000116,
+          "digital_ripple_pp": 0.0241,
+          "digital_butterworth_ripple_pp": 0.000425
+        }
+      }
+    },
+    "butterworth_cutoff_hz": 20.0,
+    "offset_0.2V": {
+      "mean_output_3_to_4s": 0.9122,
+      "shift_vs_no_offset": 0.0748
+    }
+  }
+}
